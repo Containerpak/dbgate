@@ -4,7 +4,7 @@
   "name": "DbGate",
   "description": "Manage SQL and NoSQL databases with one desktop client.",
   "version": "7.2.6",
-  "image": "ghcr.io/containerpak/dbgate@sha256:3d16a3bc3c88711c5049816eefae4d83c824f54efacd22979a1bf6324306ce0c",
+  "image": "ghcr.io/containerpak/dbgate@sha256:4b66daf83172a2ec5735a0ada8b8c97fc9e62602eab637bebe917dd96a4a1cf0",
   "binaries": [
     "/usr/bin/dbgate"
   ],
